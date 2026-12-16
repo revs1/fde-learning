@@ -16,6 +16,7 @@ complaints = [
     {"id": 2, "type": "billing"},
     {"id": 3, "type": "network"},
         {"id": 4, "type" : ""},
+        {"id": 5, "type" : None}
 ]
 
 print(get_complaints_count(complaints))
